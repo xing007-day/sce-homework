@@ -31,8 +31,6 @@
 | **<font style="color:rgb(23, 24, 28);">名词</font>** | **<font style="color:rgb(23, 24, 28);">含义</font>** |
 | :--- | :--- |
 | <font style="color:rgb(23, 24, 28);">Session（会话）</font> | <font style="color:rgb(23, 24, 28);">服务端为某一用户/浏览器会话保存的状态数据（登录身份、购物车、验证码状态等）。数据放在服务端（内存/Redis/数据库），通常有一个有效期。</font> |
-| <font style="color:rgb(23, 24, 28);">Session ID</font> | <font style="color:rgb(23, 24, 28);">服务端生成的一串随机标识（如</font><font style="color:rgb(23, 24, 28);"> </font>`<font style="color:rgb(23, 24, 28);">JSESSIONID</font>`<br/><font style="color:rgb(23, 24, 28);">、</font>`<font style="color:rgb(23, 24, 28);">PHPSESSID</font>`<br/><font style="color:rgb(23, 24, 28);">、</font>`<font style="color:rgb(23, 24, 28);">connect.sid</font>`<br/><font style="color:rgb(23, 24, 28);">、</font>`<font style="color:rgb(23, 24, 28);">SESSION</font>`<br/><font style="color:rgb(23, 24, 28);">）。浏览器通过 Cookie（或 URL 重写）带回它，服务器据此查对应的 Session 数据。</font> |
-| <font style="color:rgb(23, 24, 28);">Session Cookie（服务端视角）</font> | <font style="color:rgb(23, 24, 28);">存放 Session ID 的 Cookie，通常配合 HttpOnly/Secure；很多框架设成浏览器关闭即失效。</font> |
 | <font style="color:rgb(23, 24, 28);">会话固定/会话劫持</font> | <font style="color:rgb(23, 24, 28);">攻击者让用户使用已知 Session ID（固定）或窃取 Session ID（劫持）来冒用登录态；防御：登录后更换 Session ID、HttpOnly、Secure、SameSite。</font> |
 | <font style="color:rgb(23, 24, 28);">为什么需要 Session</font> | <font style="color:rgb(23, 24, 28);">HTTP 是无状态协议，每个请求相互独立；Session 让服务器能"记住"用户。</font> |
 
@@ -40,4 +38,7 @@
 <!-- 这是一张图片，ocr 内容为： -->
 ![](https://cdn.nlark.com/yuque/0/2026/png/68387380/1798032448596-cc0bbdfa-0fa7-4601-9715-a446e872a847.png)<!-- 这是一张图片，ocr 内容为： -->
 ![](https://cdn.nlark.com/yuque/0/2026/png/68387380/1798032448451-a72c9fdd-bb40-4c84-a9e0-c26b37391e08.png)
+
+<!-- 这是一张图片，ocr 内容为： -->
+![](https://cdn.nlark.com/yuque/0/2026/png/68387380/1798033071804-44a4db95-49a7-4d3d-a4c3-459693e78e19.png)
 
