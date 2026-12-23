@@ -37,3 +37,7 @@
 | <font style="color:rgb(23, 24, 28);">为什么需要 Session</font> | <font style="color:rgb(23, 24, 28);">HTTP 是无状态协议，每个请求相互独立；Session 让服务器能"记住"用户。</font> |
 
 
+<!-- 这是一张图片，ocr 内容为： -->
+![](https://cdn.nlark.com/yuque/0/2026/png/68387380/1798032448596-cc0bbdfa-0fa7-4601-9715-a446e872a847.png)<!-- 这是一张图片，ocr 内容为： -->
+![](https://cdn.nlark.com/yuque/0/2026/png/68387380/1798032448451-a72c9fdd-bb40-4c84-a9e0-c26b37391e08.png)
+
