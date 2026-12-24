@@ -22,8 +22,8 @@
 <!-- 这是一张图片，ocr 内容为： -->
 ![](https://cdn.nlark.com/yuque/0/2026/png/68387380/1798090649359-0c44c6ef-165b-460a-bf5c-ae643d25505e.png)
 
-<font style="color:rgb(23, 24, 28);">观察第一行开头 </font>`<font style="color:rgb(23, 24, 28);">33 0e 15 18</font>`<font style="color:rgb(23, 24, 28);">，尝试用 Base64 常见前缀当已知明文：</font>  
-<font style="color:rgb(23, 24, 28);">Base64 的 </font>`<font style="color:rgb(23, 24, 28);">"fla"</font>`<font style="color:rgb(23, 24, 28);"> = </font>`<font style="color:rgb(23, 24, 28);">"Zmxh"</font>`<font style="color:rgb(23, 24, 28);">逐字节反推：</font>
+<font style="color:rgb(23, 24, 28);">观察第一行开头 33 0e 15 18，尝试用 Base64 常见前缀当已知明文：</font>  
+<font style="color:rgb(23, 24, 28);">Base64 的 "fla" = "Zmxh"逐字节反推：</font>
 
 <!-- 这是一张图片，ocr 内容为： -->
 ![](https://cdn.nlark.com/yuque/0/2026/png/68387380/1798091395825-2e5bd26f-1956-4c03-b7c0-5d9fad41146e.png)
@@ -63,6 +63,6 @@
 
 **<font style="color:rgb(23, 24, 28);">三、总结</font>**
 
-<font style="color:rgb(23, 24, 28);">本题为两层编码：</font>`<font style="color:rgb(23, 24, 28);">flag{}</font>`<font style="color:rgb(23, 24, 28);"> → Base64（</font>`<font style="color:rgb(23, 24, 28);">ZmxhZ3...</font>`<font style="color:rgb(23, 24, 28);">）→ 用 </font>`<font style="color:rgb(23, 24, 28);">icmpk3y</font>`<font style="color:rgb(23, 24, 28);"> 循环 XOR 得到 ICMP 载荷密文。  
-</font><font style="color:rgb(23, 24, 28);">破题点是把「重复 ASCII 密钥 XOR」与「Base64 前缀 </font>`<font style="color:rgb(23, 24, 28);">Zmxh</font>`<font style="color:rgb(23, 24, 28);">」结合，用已知明文反推密钥。</font>
+<font style="color:rgb(23, 24, 28);">本题为两层编码：flag（） → Base64（ZmxhZ3.....）→ 用 imcpk3y循环 XOR 得到 ICMP 载荷密文。  
+</font><font style="color:rgb(23, 24, 28);">破题点是把重复 ASCII 密钥 XOR与Base64 前缀 Zmxh 结合，用已知明文反推密钥。</font>
 
